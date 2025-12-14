@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi 👋 I'm Abdullah Shahoud
 
-<!--
-**AbdullahShahoud/AbdullahShahoud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Flutter Developer specializing in building scalable and offline-first mobile applications.
 
-Here are some ideas to get you started:
+- 💙 Flutter & Dart
+- 🧠 State Management: Bloc, Provider
+- 💾 Local Storage: SQLite, SharedPreferences
+- 🌐 REST APIs Integration
+- 📱 Responsive UI Design
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+- 🛠️ **AccountMe** – Aluminum Crafts Calculator App  
+- 🎓 **Learn Programming** – Educational Flutter Platform  
+- ⚽ **AMS** – Sports Facility Management App  
+
+📌 I enjoy solving real-world problems and building practical mobile solutions.
+
+🔗 LinkedIn: https://www.linkedin.com/in/abdullah-shahoud  
+
